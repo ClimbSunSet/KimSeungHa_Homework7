@@ -1,0 +1,28 @@
+// RotatingActor.h
+
+#pragma once
+
+#include "CoreMinimal.h"
+#include "GameFramework/Actor.h"
+#include "RotatingActor.generated.h"
+
+UCLASS()
+class HOMEWORK7_API ARotatingActor : public AActor
+{
+	GENERATED_BODY()
+	
+public:	
+	// Sets default values for this actor's properties
+	ARotatingActor();
+	UPROPERTY(EditAnywhere, BlueprintReadWrite, Category = "RotateSpeed")
+	float RotateSpeed = 50.0f;
+
+protected:
+	// Called when the game starts or when spawned
+	virtual void BeginPlay() override;
+
+public:	
+	// Called every frame
+	virtual void Tick(float DeltaTime) override;
+
+};
